@@ -1,0 +1,14 @@
+# Solar Panel Detection Application Requirements
+
+# Core dependencies
+numpy>=1.21.0
+opencv-python>=4.5.0
+requests>=2.26.0
+
+# Optional but recommended
+Pillow>=8.3.0  # Additional image processing support
+
+# Development dependencies (optional)
+pytest>=7.0.0  # For running tests
+black>=22.0.0  # Code formatting
+flake8>=4.0.0  # Linting
